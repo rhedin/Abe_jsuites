@@ -1,3 +1,11 @@
+# rhedin/Abe_jsuites is a clone of jsuites/jsuites 
+
+Now that my project depends on it, I cloned it so it can't disappear.  I don't intend to make many (any) changes to it. 
+
+jsuites was written by Paul Hodel.  It is associated with https://bossanova.uk. 
+
+----
+
 ![The javascript web components](https://jsuites.net/templates/default/img/logo.svg)
 
 ## jSuites v5 - Web components and JavaScript plugins. 
